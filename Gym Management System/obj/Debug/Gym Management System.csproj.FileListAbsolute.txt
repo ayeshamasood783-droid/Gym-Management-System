@@ -1,0 +1,46 @@
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\bin\Debug\Gym Management System.exe.config
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\bin\Debug\Gym Management System.exe
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\bin\Debug\Gym Management System.pdb
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\bin\Debug\Newtonsoft.Json.dll
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\bin\Debug\Newtonsoft.Json.xml
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\Gym Management System.csproj.AssemblyReference.cache
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\AddDiet.baml
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\AddExercise.baml
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\AddInjury.baml
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\AddWorkout.baml
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\AdminDashboard.baml
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\MemberDashboard.baml
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\MemberLoginWindow.baml
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\MembersWindow.baml
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\TrainerDashboard.baml
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\TrainerLoginWindow.baml
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\TrainersWindow.baml
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\AddDiet.g.cs
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\AddExercise.g.cs
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\AddInjury.g.cs
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\AddWorkout.g.cs
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\AdminDashboard.g.cs
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\MainWindow.g.cs
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\MemberDashboard.g.cs
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\MemberLoginWindow.g.cs
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\MemberRegistration.g.cs
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\MembershipWindow.g.cs
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\MembersWindow.g.cs
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\PaymentWindow.g.cs
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\TrainerDashboard.g.cs
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\TrainerLoginWindow.g.cs
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\TrainersWindow.g.cs
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\App.g.cs
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\Gym Management System_MarkupCompile.cache
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\Gym Management System_MarkupCompile.lref
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\MainWindow.baml
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\MemberRegistration.baml
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\MembershipWindow.baml
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\PaymentWindow.baml
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\Gym Management System.g.resources
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\Gym_Management_System.Properties.Resources.resources
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\Gym Management System.csproj.GenerateResource.cache
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\Gym Management System.csproj.CoreCompileInputs.cache
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\Gym Mana.345D8516.Up2Date
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\Gym Management System.exe
+C:\Users\4A\source\repos\Gym Management System\Gym Management System\obj\Debug\Gym Management System.pdb

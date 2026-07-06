@@ -1,0 +1,164 @@
+﻿<Window x:Class="Gym_Management_System.TrainerDashboard"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Trainer Dashboard"
+        Height="680"
+        Width="1150"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="#F5F7FA">
+
+    <Grid Margin="20">
+
+        <!-- ROWS -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- HEADER -->
+        <Border Background="#1E3A5F"
+                CornerRadius="15"
+                Padding="25"
+                Margin="0,0,0,15">
+            <StackPanel>
+                <TextBlock x:Name="txtWelcome"
+                           Text="Welcome Trainer"
+                           Foreground="White"
+                           FontSize="26"
+                           FontWeight="Bold"/>
+                <TextBlock Text="Manage members, workouts, diet injuries"
+                           Foreground="#A0C4E2"
+                           FontSize="13"
+                           Margin="0,5,0,0"/>
+            </StackPanel>
+        </Border>
+
+        <!-- BUTTONS -->
+        <Border Grid.Row="1"
+                Background="White"
+                CornerRadius="15"
+                Padding="15"
+                Margin="0,0,0,15">
+
+            <WrapPanel HorizontalAlignment="Center">
+
+                <Button Content="➕ ADD Workout"
+                        Width="170" Height="40" Margin="8"
+                        Background="#059669" Foreground="White"
+                        Click="btnAddWorkout_Click"/>
+
+                <Button Content="🍽 ADD Diet"
+                        Width="170" Height="40" Margin="8"
+                        Background="#D97706" Foreground="White"
+                        Click="btnAddDiet_Click"/>
+
+                <Button Content="🏋️ ADD Exercise"
+                        Width="170" Height="40" Margin="8"
+                        Background="#2563EB" Foreground="White"
+                        Click="btnAddExercise_Click"/>
+
+                <Button Content="🩹 ADD Injury"
+                        Width="170" Height="40" Margin="8"
+                        Background="#DC2626" Foreground="White"
+                        Click="btnAddInjury_Click"/>
+
+            </WrapPanel>
+        </Border>
+
+        <!-- TABS -->
+        <TabControl Grid.Row="2" Background="White">
+
+            <!-- MEMBERS -->
+            <TabItem Header="👥 Members">
+                <Border Padding="10">
+                    <DataGrid x:Name="dataGridMembers"
+                              AutoGenerateColumns="True"
+                              FontSize="12"
+                              RowHeight="35"
+                              AlternatingRowBackground="#F9FAFB"
+                              IsReadOnly="True"/>
+                </Border>
+            </TabItem>
+
+            <!-- WORKOUT -->
+            <TabItem Header="💪 Workout Plans">
+                <Border Padding="10">
+                    <DataGrid x:Name="dataGridWorkout"
+                              AutoGenerateColumns="True"
+                              FontSize="12"
+                              RowHeight="35"
+                              AlternatingRowBackground="#F9FAFB"
+                              IsReadOnly="True"/>
+                </Border>
+            </TabItem>
+
+            <!-- DIET -->
+            <TabItem Header="🍽 Diet Plans">
+                <Border Padding="10">
+                    <DataGrid x:Name="dataGridDiet"
+                              AutoGenerateColumns="True"
+                              FontSize="12"
+                              RowHeight="35"
+                              AlternatingRowBackground="#F9FAFB"
+                              IsReadOnly="True"/>
+                </Border>
+            </TabItem>
+
+            <!-- EXERCISES -->
+            <TabItem Header="🏋️ Exercises">
+                <Border Padding="10">
+                    <DataGrid x:Name="dataGridExercise"
+                              AutoGenerateColumns="True"
+                              FontSize="12"
+                              RowHeight="35"
+                              AlternatingRowBackground="#F9FAFB"
+                              IsReadOnly="True"/>
+                </Border>
+            </TabItem>
+
+            <!-- INJURIES -->
+            <TabItem Header="🩹 Injuries">
+                <Border Padding="10">
+                    <DataGrid x:Name="dataGridInjury"
+                              AutoGenerateColumns="True"
+                              FontSize="12"
+                              RowHeight="35"
+                              AlternatingRowBackground="#F9FAFB"
+                              IsReadOnly="True">
+
+                        <!-- 🔥 HIGHLIGHT SYSTEM -->
+                        <DataGrid.RowStyle>
+                            <Style TargetType="DataGridRow">
+
+                                <Style.Triggers>
+
+                                    <!-- RED -->
+                                    <DataTrigger Binding="{Binding RecoveryStatus}" Value="Not Recovered">
+                                        <Setter Property="Background" Value="#FECACA"/>
+                                    </DataTrigger>
+
+                                    <!-- ORANGE -->
+                                    <DataTrigger Binding="{Binding RecoveryStatus}" Value="Recovering">
+                                        <Setter Property="Background" Value="#FEF3C7"/>
+                                    </DataTrigger>
+
+                                    <!-- GREEN -->
+                                    <DataTrigger Binding="{Binding RecoveryStatus}" Value="Recovered">
+                                        <Setter Property="Background" Value="#DCFCE7"/>
+                                    </DataTrigger>
+
+                                </Style.Triggers>
+
+                            </Style>
+                        </DataGrid.RowStyle>
+
+                    </DataGrid>
+                </Border>
+            </TabItem>
+
+        </TabControl>
+
+    </Grid>
+</Window>
